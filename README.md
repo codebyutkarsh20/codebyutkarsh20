@@ -13,4 +13,4 @@ I’m a **Business Architect at ROINET Solution** and an **IIT Bombay alum** wit
 | [Context Builder](https://github.com/codebyutkarsh20/context_builder) | A SWE-bench project that explores code localization, model routing, and test-based verification for software fixes. |
 | [Video Production Skill](https://github.com/codebyutkarsh20/video-production-skill) | An open agent skill for planning, editing, and repairing video with local media tools. |
 | [Fine-tuning SigLIP](https://github.com/codebyutkarsh20/Finetune-SigLIP) | A notebook walkthrough for fine-tuning vision models on multi-label image classification. |
-| [E-commerce Delivery Prediction](https://github.com/codebyutkarsh20/olist-logistics-prediction) | A machine learning pipeline for predicting delivery delays with the Olist e-commerce dataset. |
+| [E-commerce Delivery Prediction](https://github.com/codebyutkarsh20/olist-logistics-prediction) | A machine learning pipeline for predicting delivery times with the Olist e-commerce dataset. |
