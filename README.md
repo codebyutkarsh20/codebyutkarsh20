@@ -1,10 +1,14 @@
-![Utkarsh Patidar — Applied AI, fintech, and automation](./profile-banner.svg)
+![Utkarsh Patidar — Applied AI, workflow automation, and backend engineering](./profile-banner.svg)
+
 
 I’m a **Business Architect at ROINET Solution** and an **IIT Bombay alum** with a background in backend engineering. I build applied AI tools and automate workflows for teams that work with financial and operational data.
 
+
 [LinkedIn](https://www.linkedin.com/in/utkarsh-patidar-463508223/) · [YouTube](https://www.youtube.com/channel/UCXHDYM3AN-ZmCCEDtoCjBnQ)
 
+
 ## Selected projects
+
 
 | Project | What it does |
 | --- | --- |
@@ -14,3 +18,4 @@ I’m a **Business Architect at ROINET Solution** and an **IIT Bombay alum** wit
 | [Video Production Skill](https://github.com/codebyutkarsh20/video-production-skill) | An open agent skill for planning, editing, and repairing video with local media tools. |
 | [Fine-tuning SigLIP](https://github.com/codebyutkarsh20/Finetune-SigLIP) | A notebook walkthrough for fine-tuning vision models on multi-label image classification. |
 | [E-commerce Delivery Prediction](https://github.com/codebyutkarsh20/olist-logistics-prediction) | A machine learning pipeline for predicting delivery times with the Olist e-commerce dataset. |
+
